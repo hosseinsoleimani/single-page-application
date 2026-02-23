@@ -1,5 +1,12 @@
+import NavBar from "../components/NavBar";
+
 function AboutUs() {
-  return <div>AboutUs</div>;
+  return (
+    <div>
+      <NavBar />
+      <h1>AboutUs</h1>
+    </div>
+  );
 }
 
 export default AboutUs;

@@ -1,10 +1,11 @@
-import { Link } from "react-router-dom";
+import NavBar from "../components/NavBar";
 
 function HomePage() {
   return (
     <div>
-      <Link to="/courses">courses</Link>
-      <Link to="/about-us">About-Us</Link>
+      <NavBar />
+
+      <h1>Home-Page</h1>
     </div>
   );
 }
